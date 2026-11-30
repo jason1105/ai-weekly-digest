@@ -1,78 +1,78 @@
 {
-  "generated_at": "2026-11-23T20:41:09.866271Z",
-  "week": "2026 第 47 周",
+  "generated_at": "2026-11-30T21:45:54.145949Z",
+  "week": "2026 第 48 周",
   "year": 2026,
-  "week_number": 47,
+  "week_number": 48,
   "items": [
     {
-      "title": "Nvidia Reinstates Jensen Huang as CEO",
-      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
       "source": "HN",
-      "summary": "英伟达重新任命黄仁勋为CEO，反映AI算力竞争进入关键阶段。高管变动可能影响GPU路线、CUDA生态与供应链策略；开发者需关注后续产品节奏、定价及AI基础设施投资方向。",
-      "score": 1500
+      "summary": "Nvdriver 是面向 Nvidia GPU 的净室开源 Rust Linux 内核驱动，获高分关注。它为 Linux 用户提供闭源驱动之外的新选择，也展示 Rust 进入内核驱动开发的可行性，值得关注兼容性、性能与上游协作进展。",
+      "score": 711
     },
     {
-      "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
-      "url": "https://z.ai/blog/glm-5.4",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
       "source": "HN",
-      "summary": "GLM-5.4提出首个loop transformer，目标提升通用编码能力。若效果稳定，将增强代码生成、修复与多步推理表现；开发者可关注其API、开源权重与基准成绩，评估替代现有编码助手。",
-      "score": 932
+      "summary": "Anthropic 据称取得密码分析成果，论文标题已泄露，引发安全圈关注。若属实质突破，可能影响现有加密假设与 AI 辅助密码分析方向；开发者应关注后续论文、复现与迁移建议。",
+      "score": 385
     },
     {
-      "title": "Ladybird is now in alpha",
-      "url": "https://ladybird.org/posts/alpha/",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/",
       "source": "HN",
-      "summary": "Ladybird浏览器引擎进入alpha阶段，走独立内核路线。它为非Chromium/Gecko生态提供新选择，有助于推动Web标准竞争；开发者可开始测试兼容性并反馈问题，但暂不宜用于生产环境。",
-      "score": 913
+      "summary": "该项目展示由 Gemini 4 直接以代码形式写出初始权重的 LLM，探索“权重即代码”的新范式。它可能简化模型分发、审计与复现，但也引发可解释性和安全边界讨论，值得 AI 工程团队跟进。",
+      "score": 438
     },
     {
-      "title": "XNU Linux: Full OS X GUI Userspace on Linux",
-      "url": "https://github.com/AFK-surf/xnulinux",
+      "title": "Roc version 0.1.0, eight years in the making",
+      "url": "https://rtfeldman.com/roc-0.1.0",
       "source": "HN",
-      "summary": "XNU Linux尝试在Linux上运行完整macOS图形用户空间，探索跨内核兼容层。对开发者的价值在于研究Darwin/XNU接口与桌面移植；早期项目风险较高，但可能催生新的兼容与虚拟化方案。",
-      "score": 567
+      "summary": "Roc 语言历经八年发布 0.1.0，标志这一函数式友好、面向可靠性的语言进入可用阶段。对寻求 Rust/Elm 之外选择的开发者，值得评估其工具链、平台支持、生态成熟度与迁移成本。",
+      "score": 401
     },
     {
-      "title": "Apple removed my open-source app from EU App Stores after 9 years",
-      "url": "https://github.com/glushchenko/fsnotes/discussions/2056",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
       "source": "HN",
-      "summary": "开源应用在经营九年后被苹果从欧盟App Store下架，凸显平台合规与分发权风险。开发者应重视欧盟DMA规则、签名与备援分发渠道，避免单一商店政策变化导致用户和收入中断。",
-      "score": 261
+      "summary": "DoorDash 分享如何在不损失准确率的前提下，将 LLM 搜索成本降低 98%。案例涵盖检索架构与模型调用优化，对正在把 LLM 搜索投入生产的团队有直接参考价值，尤其适合成本敏感场景。",
+      "score": 141
     },
     {
-      "title": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
-      "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
+      "title": "We Must Pace the Frontier, Part 2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
       "source": "HN",
-      "summary": "NariQ将Qwen3.8-27B压缩到10GB文件，声称接近BF16效果。这降低了本地部署大模型的门槛，适合显存有限的工作站；开发者可测试GGUF量化质量与推理速度，权衡精度和内存占用。",
-      "score": 65
+      "summary": "Anthropic CEO Dario Amodei 在第二部分继续讨论“必须控制前沿 AI 节奏”。文章涉及能力评估、安全治理与行业自律，对理解前沿模型公司的政策立场和合规方向有帮助，开发者需关注 API 与部署规则变化。",
+      "score": 246
+    },
+    {
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "source": "HN",
+      "summary": "文章揭示 Linux 内核中隐藏的 TCP 限速问题，并结合 Nginx 调试过程分析成因。对后端、网络与 SRE 团队而言，这类内核级性能陷阱会直接影响吞吐和延迟，文中排查方法可复用到生产环境。",
+      "score": 266
+    },
+    {
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "source": "HN",
+      "summary": "这篇可视化指南系统拆解 Agent Harness 的组成：工具调用、记忆、规划、执行循环与安全护栏。它能帮助开发者理解不同 Agent 框架的抽象层，为选型、调试和自建运行时提供清晰心智模型。",
+      "score": 101
     },
     {
       "title": "openclaw/openclaw -- The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
-      "summary": "OpenClaw定位为跨系统、跨平台的执行型AI代理，强调真正完成任务而非只对话。对开发者而言，它可能成为自动化桌面操作与工具调用的基础层，需关注权限、安全沙箱与可观测性。",
-      "score": 395107
+      "summary": "OpenClaw 是跨操作系统、跨平台的 AI Agent 项目，强调真正执行任务而非只对话。其高关注度反映 Agent 运行时与工具生态的竞争；开发者可考察其扩展机制、安全模型和实际自动化能力。",
+      "score": 395483
     },
     {
       "title": "morluto/rea -- Reverse engineer anything with agents, from app behavior down to native binaries.",
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
-      "summary": "rea用AI代理做逆向工程，从应用行为分析到原生二进制均可覆盖。它把代理编排引入安全研究与兼容性分析，能提升样本分析效率；开发者需注意合法合规、误报和二进制环境隔离。",
-      "score": 475425
-    },
-    {
-      "title": "obra/superpowers -- An agentic skills framework & software development methodology that works.",
-      "url": "https://github.com/obra/superpowers",
-      "source": "GitHub",
-      "summary": "Superpowers提供代理技能框架与开发方法论，试图把AI编码代理纳入可复用流程。它关注任务拆解、技能封装与协作规范，有助团队提升代理可控性；可评估其与主流编码工具的集成。",
-      "score": 324939
-    },
-    {
-      "title": "codecrafters-io/build-your-own-x -- Master programming by recreating your favorite technologies from scratch.",
-      "url": "https://github.com/codecrafters-io/build-your-own-x",
-      "source": "GitHub",
-      "summary": "build-your-own-x汇总从零实现数据库、编译器、操作系统等教程，是理解底层原理的高质量入口。对开发者而言，它适合系统补课与面试准备；项目经久不衰，也反映动手造轮子的学习价值。",
-      "score": 564986
+      "summary": "rea 主打用 Agent 逆向分析任意对象，从应用行为到原生二进制。它把 AI 代理引入安全研究与二进制分析流程，可能提升漏洞挖掘和协议分析效率，但也要关注误报、权限控制与合规风险。",
+      "score": 484686
     }
   ]
 }
