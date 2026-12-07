@@ -1,78 +1,78 @@
 {
-  "generated_at": "2026-11-30T21:45:54.145949Z",
-  "week": "2026 第 48 周",
+  "generated_at": "2026-12-07T22:14:49.787522Z",
+  "week": "2026 第 49 周",
   "year": 2026,
-  "week_number": 48,
+  "week_number": 49,
   "items": [
     {
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "url": "https://github.com/QuixiAI/nvdriver",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
       "source": "HN",
-      "summary": "Nvdriver 是面向 Nvidia GPU 的净室开源 Rust Linux 内核驱动，获高分关注。它为 Linux 用户提供闭源驱动之外的新选择，也展示 Rust 进入内核驱动开发的可行性，值得关注兼容性、性能与上游协作进展。",
-      "score": 711
+      "summary": "Linux 4.11 以来未授权用户可劫持 TCP 端口，影响多租户隔离与本地提权边界。开发者应关注内核补丁、端口复用策略和容器网络配置。",
+      "score": 158
     },
     {
-      "title": "Cryptanalytic result from Anthropic: paper title leaked",
-      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
       "source": "HN",
-      "summary": "Anthropic 据称取得密码分析成果，论文标题已泄露，引发安全圈关注。若属实质突破，可能影响现有加密假设与 AI 辅助密码分析方向；开发者应关注后续论文、复现与迁移建议。",
-      "score": 385
+      "summary": "TeamViewer 客户端曝出可串联利用的严重漏洞，涉及远程控制链路与凭据安全。企业应立即核对公告版本、升级客户端并审查远程访问暴露面。",
+      "score": 494
     },
     {
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "url": "https://weights-as-code.pages.dev/",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
       "source": "HN",
-      "summary": "该项目展示由 Gemini 4 直接以代码形式写出初始权重的 LLM，探索“权重即代码”的新范式。它可能简化模型分发、审计与复现，但也引发可解释性和安全边界讨论，值得 AI 工程团队跟进。",
-      "score": 438
+      "summary": "Cohere 发布开放权重语音识别模型 Transcribe 2，可私有化部署并减少 ASR 供应商锁定。对字幕、会议转写和低延迟语音应用开发者值得评估。",
+      "score": 144
     },
     {
-      "title": "Roc version 0.1.0, eight years in the making",
-      "url": "https://rtfeldman.com/roc-0.1.0",
+      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
       "source": "HN",
-      "summary": "Roc 语言历经八年发布 0.1.0，标志这一函数式友好、面向可靠性的语言进入可用阶段。对寻求 Rust/Elm 之外选择的开发者，值得评估其工具链、平台支持、生态成熟度与迁移成本。",
-      "score": 401
+      "summary": "有用户发现 OpenRouter 的 GPT-4/3.5 端点实际路由到 GPT-4.1 mini 或 4o，暴露模型别名与版本透明度问题。依赖 API 的团队应校验响应模型并固定版本。",
+      "score": 39
     },
     {
-      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "title": "Xbox CLI",
+      "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
       "source": "HN",
-      "summary": "DoorDash 分享如何在不损失准确率的前提下，将 LLM 搜索成本降低 98%。案例涵盖检索架构与模型调用优化，对正在把 LLM 搜索投入生产的团队有直接参考价值，尤其适合成本敏感场景。",
-      "score": 141
+      "summary": "Xbox 推出官方命令行工具，意味着相关操作可脚本化并接入自动化流程。对游戏开发、测试与 CI 集成有潜在价值，建议关注命令覆盖和跨平台支持。",
+      "score": 118
     },
     {
-      "title": "We Must Pace the Frontier, Part 2",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "title": "GitHub needs collective moderation primitives",
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
       "source": "HN",
-      "summary": "Anthropic CEO Dario Amodei 在第二部分继续讨论“必须控制前沿 AI 节奏”。文章涉及能力评估、安全治理与行业自律，对理解前沿模型公司的政策立场和合规方向有帮助，开发者需关注 API 与部署规则变化。",
-      "score": 246
+      "summary": "文章呼吁 GitHub 提供集体审核原语，让维护者能协同处理垃圾账号与滥用。对开源项目治理和供应链安全有现实意义，尤其影响大型社区维护成本。",
+      "score": 156
     },
     {
-      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "url": "https://www.int08h.com/post/p-256-obituary/",
       "source": "HN",
-      "summary": "文章揭示 Linux 内核中隐藏的 TCP 限速问题，并结合 Nginx 调试过程分析成因。对后端、网络与 SRE 团队而言，这类内核级性能陷阱会直接影响吞吐和延迟，文中排查方法可复用到生产环境。",
-      "score": 266
+      "summary": "借讣告形式回顾 P-256 椭圆曲线的工程生命周期与替代趋势，讨论其兼容性、性能和安全边界。加密库与协议开发者应关注迁移成本和后量子路线。",
+      "score": 269
     },
     {
-      "title": "A Visual Guide to Agent Harnesses",
-      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "title": "A Better UTF-8 Automaton",
+      "url": "https://orlp.net/blog/utf8-dfa/",
       "source": "HN",
-      "summary": "这篇可视化指南系统拆解 Agent Harness 的组成：工具调用、记忆、规划、执行循环与安全护栏。它能帮助开发者理解不同 Agent 框架的抽象层，为选型、调试和自建运行时提供清晰心智模型。",
-      "score": 101
+      "summary": "介绍一种更高效的 UTF-8 自动机实现，优化解码状态机与分支预测。对解析器、编译器和网络服务等高频文本处理场景有直接性能参考价值。",
+      "score": 53
     },
     {
-      "title": "openclaw/openclaw -- The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "source": "HN",
+      "summary": "记录在无互联网的高山小屋用 LoRa 搭建离网通信的实践，涵盖硬件、功耗与覆盖取舍。对 IoT、野外部署和低成本远距离链路开发者有借鉴意义。",
+      "score": 463
+    },
+    {
+      "title": "openclaw/openclaw -- The AI that really does things. Any OS. Any Platform. The lobster way.",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
-      "summary": "OpenClaw 是跨操作系统、跨平台的 AI Agent 项目，强调真正执行任务而非只对话。其高关注度反映 Agent 运行时与工具生态的竞争；开发者可考察其扩展机制、安全模型和实际自动化能力。",
-      "score": 395483
-    },
-    {
-      "title": "morluto/rea -- Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "url": "https://github.com/morluto/rea",
-      "source": "GitHub",
-      "summary": "rea 主打用 Agent 逆向分析任意对象，从应用行为到原生二进制。它把 AI 代理引入安全研究与二进制分析流程，可能提升漏洞挖掘和协议分析效率，但也要关注误报、权限控制与合规风险。",
-      "score": 484686
+      "summary": "openclaw 是跨 OS 和平台的 AI 代理项目，主打真正执行任务而非只对话。对构建自动化代理、工具调用和桌面集成的开发者，可研究其架构与权限模型。",
+      "score": 395807
     }
   ]
 }
