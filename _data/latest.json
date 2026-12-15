@@ -1,78 +1,78 @@
 {
-  "generated_at": "2026-12-07T22:14:49.787522Z",
-  "week": "2026 第 49 周",
+  "generated_at": "2026-12-15T05:50:02.930740Z",
+  "week": "2026 第 50 周",
   "year": 2026,
-  "week_number": 49,
+  "week_number": 50,
   "items": [
     {
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "source": "HN",
-      "summary": "Linux 4.11 以来未授权用户可劫持 TCP 端口，影响多租户隔离与本地提权边界。开发者应关注内核补丁、端口复用策略和容器网络配置。",
-      "score": 158
+      "summary": "DeepSeek 更新 v4.1-Flash-1214，主打高吞吐低成本推理，HN 热度破两千，反映开发者对高性价比模型的强烈需求。建议实测其 API 价格、上下文与工具调用，评估是否迁移现有应用。",
+      "score": 2012
     },
     {
-      "title": "Critical Vulnerability Chain in TeamViewer Clients",
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
       "source": "HN",
-      "summary": "TeamViewer 客户端曝出可串联利用的严重漏洞，涉及远程控制链路与凭据安全。企业应立即核对公告版本、升级客户端并审查远程访问暴露面。",
-      "score": 494
+      "summary": "OpenAI 官宣 Skydive 项目，HN 热度 1255 高居前列。具体定位尚待官方文档明确，但高讨论度显示其可能牵动 OpenAI 平台与开发者生态。建议跟进发布说明和 API 变更，评估对现有集成的影响。",
+      "score": 1255
     },
     {
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "url": "https://cohere.com/blog/transcribe-2",
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "url": "https://status.hashicorp.com",
       "source": "HN",
-      "summary": "Cohere 发布开放权重语音识别模型 Transcribe 2，可私有化部署并减少 ASR 供应商锁定。对字幕、会议转写和低延迟语音应用开发者值得评估。",
-      "score": 144
+      "summary": "HashiCorp HCP Terraform 周末后仍故障未恢复。对依赖托管 Terraform 的团队，这是 IaC 控制面单点风险的现实案例。建议排查流水线与状态管理对它的依赖，并准备自托管或备份方案，降低类似中断影响。",
+      "score": 600
     },
     {
-      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
       "source": "HN",
-      "summary": "有用户发现 OpenRouter 的 GPT-4/3.5 端点实际路由到 GPT-4.1 mini 或 4o，暴露模型别名与版本透明度问题。依赖 API 的团队应校验响应模型并固定版本。",
-      "score": 39
+      "summary": "Google 推出 Gemini Agent 概览页，HN 热度 485。代理型 AI 正从问答走向自主执行任务，直接影响开发者构建自动化工作流的方式。值得关注其工具调用、权限与集成能力，判断是否纳入自家 Agent 技术选型。",
+      "score": 485
     },
     {
-      "title": "Xbox CLI",
-      "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
-      "source": "HN",
-      "summary": "Xbox 推出官方命令行工具，意味着相关操作可脚本化并接入自动化流程。对游戏开发、测试与 CI 集成有潜在价值，建议关注命令覆盖和跨平台支持。",
-      "score": 118
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "source": "GitHub",
+      "summary": "rea 是一个 TypeScript 反向工程工具，宣称可从应用行为一路还原到原生二进制，星标近 50 万。高热度说明开发者对逆向、安全分析与互操作需求旺盛。适合用于协议分析、兼容层与安全研究，但需注意合规边界。",
+      "score": 499765
     },
     {
-      "title": "GitHub needs collective moderation primitives",
-      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-      "source": "HN",
-      "summary": "文章呼吁 GitHub 提供集体审核原语，让维护者能协同处理垃圾账号与滥用。对开源项目治理和供应链安全有现实意义，尤其影响大型社区维护成本。",
-      "score": 156
-    },
-    {
-      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
-      "url": "https://www.int08h.com/post/p-256-obituary/",
-      "source": "HN",
-      "summary": "借讣告形式回顾 P-256 椭圆曲线的工程生命周期与替代趋势，讨论其兼容性、性能和安全边界。加密库与协议开发者应关注迁移成本和后量子路线。",
-      "score": 269
-    },
-    {
-      "title": "A Better UTF-8 Automaton",
-      "url": "https://orlp.net/blog/utf8-dfa/",
-      "source": "HN",
-      "summary": "介绍一种更高效的 UTF-8 自动机实现，优化解码状态机与分支预测。对解析器、编译器和网络服务等高频文本处理场景有直接性能参考价值。",
-      "score": 53
-    },
-    {
-      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-      "source": "HN",
-      "summary": "记录在无互联网的高山小屋用 LoRa 搭建离网通信的实践，涵盖硬件、功耗与覆盖取舍。对 IoT、野外部署和低成本远距离链路开发者有借鉴意义。",
-      "score": 463
-    },
-    {
-      "title": "openclaw/openclaw -- The AI that really does things. Any OS. Any Platform. The lobster way.",
+      "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
-      "summary": "openclaw 是跨 OS 和平台的 AI 代理项目，主打真正执行任务而非只对话。对构建自动化代理、工具调用和桌面集成的开发者，可研究其架构与权限模型。",
-      "score": 395807
+      "summary": "openclaw 自称“真正会做事的 AI”，支持任意操作系统与平台，星标近 40 万。它将 Agent 能力落到本机执行，适合自动化运维、桌面任务与跨平台工作流。值得关注其权限模型与扩展方式，评估安全性后试用。",
+      "score": 396189
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "HN",
+      "summary": "GPT-6.3 Astra 在视频生成与 3D 建模上表现突出。生成式模型正从文本图像扩展到视频与三维资产，对内容工具和游戏开发管线影响直接。建议关注其质量、成本与 API 可用性，评估能否替代现有方案。",
+      "score": 382
+    },
+    {
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "source": "GitHub",
+      "summary": "superpowers 是面向 Agent 的技能框架与软件开发方法论，星标超 33 万。它试图把提示、技能与流程规范化，提升编码代理的可控性与复用性。对使用 Claude Code 等工具的团队，可作为组织 AI 工作流的参考。",
+      "score": 337975
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "source": "GitHub",
+      "summary": "ECC 是 Agent harness 性能优化系统，覆盖技能、记忆、安全与 Claude Code、Codex、Cursor 等工具，星标超 32 万。它回应了代理上下文管理与能力沉淀的痛点，值得研究其架构以优化自家 Agent 工作流。",
+      "score": 323016
+    },
+    {
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "source": "HN",
+      "summary": "调查报道称美国网络安全公司 Kryptos Logic 向 Predator 间谍软件提供代码。安全厂商与被滥用的监控工具产生关联，凸显供应链与伦理审查的重要性。开发者应重新审视第三方安全组件的来源与合规风险。",
+      "score": 240
     }
   ]
 }
