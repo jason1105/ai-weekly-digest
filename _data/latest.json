@@ -1,78 +1,78 @@
 {
-  "generated_at": "2026-12-15T05:50:02.930740Z",
-  "week": "2026 第 50 周",
+  "generated_at": "2026-12-21T18:20:35.540398Z",
+  "week": "2026 第 51 周",
   "year": 2026,
-  "week_number": 50,
+  "week_number": 51,
   "items": [
     {
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
       "source": "HN",
-      "summary": "DeepSeek 更新 v4.1-Flash-1214，主打高吞吐低成本推理，HN 热度破两千，反映开发者对高性价比模型的强烈需求。建议实测其 API 价格、上下文与工具调用，评估是否迁移现有应用。",
-      "score": 2012
+      "summary": "安全研究披露 skills.sh 上约 4000 个恶意 Agent 技能可投递 Windows 信息窃取器，暴露 AI 技能供应链风险。开发者应审计第三方技能来源、权限与安装脚本，避免在本地或 CI 中盲目运行。",
+      "score": 134
     },
     {
-      "title": "Skydive",
-      "url": "https://openai.com/index/meet-skydive/",
+      "title": "Working on Servo and improving the web platform for everyone",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
       "source": "HN",
-      "summary": "OpenAI 官宣 Skydive 项目，HN 热度 1255 高居前列。具体定位尚待官方文档明确，但高讨论度显示其可能牵动 OpenAI 平台与开发者生态。建议跟进发布说明和 API 变更，评估对现有集成的影响。",
-      "score": 1255
+      "summary": "本文介绍 Igalia 推进 Servo 浏览器引擎及 Web 平台兼容性的工作，涉及渲染、标准实现与社区协作。Servo 的进展为 Rust 生态和多样化浏览器内核提供选项，值得关注其对 Web 标准与嵌入场景的影响。",
+      "score": 353
     },
     {
-      "title": "HashiCorp HCP Terraform is still down after the weekend",
-      "url": "https://status.hashicorp.com",
+      "title": "OpenAI Voyager",
+      "url": "https://openai.com/index/voyager/",
       "source": "HN",
-      "summary": "HashiCorp HCP Terraform 周末后仍故障未恢复。对依赖托管 Terraform 的团队，这是 IaC 控制面单点风险的现实案例。建议排查流水线与状态管理对它的依赖，并准备自托管或备份方案，降低类似中断影响。",
-      "score": 600
+      "summary": "OpenAI 发布 Voyager，展示面向复杂任务的 AI 智能体能力与工具调用路径。其价值在于推动 Agent 从演示走向可执行工作流；开发者可关注其对应用集成、自动化编排和平台生态的潜在影响。",
+      "score": 392
     },
     {
-      "title": "Gemini Agent",
-      "url": "https://gemini.google/overview/agent/",
+      "title": "Meta Spies on Muse Conversations",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
       "source": "HN",
-      "summary": "Google 推出 Gemini Agent 概览页，HN 热度 485。代理型 AI 正从问答走向自主执行任务，直接影响开发者构建自动化工作流的方式。值得关注其工具调用、权限与集成能力，判断是否纳入自家 Agent 技术选型。",
-      "score": 485
+      "summary": "报道称 Meta 会分析 Muse 对话内容，引发 AI 聊天隐私与数据使用边界争议。对开发者而言，这再次提示在集成大模型与社交平台时需明确用户授权、数据留存和合规策略，避免敏感信息外泄。",
+      "score": 338
     },
     {
-      "title": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "source": "GitHub",
-      "summary": "rea 是一个 TypeScript 反向工程工具，宣称可从应用行为一路还原到原生二进制，星标近 50 万。高热度说明开发者对逆向、安全分析与互操作需求旺盛。适合用于协议分析、兼容层与安全研究，但需注意合规边界。",
-      "score": 499765
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "source": "HN",
+      "summary": "OpenAI 介绍 GPT-Ada 帮助物理学家推进数十年难题，体现 AI 在科研推理、假设生成与计算辅助上的潜力。开发者可关注科学智能体与领域工具链机会，但仍需重视结果验证和可复现性。",
+      "score": 240
     },
     {
-      "title": "openclaw/openclaw",
+      "title": "Formal Methods Theater",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "source": "HN",
+      "summary": "Hillel Wayne 批评形式化方法流于“剧场式”展示，指出验证工具与实际工程流程脱节。文章提醒开发者在安全关键系统中关注可落地验证、成本与团队协作，而非把形式化当作装饰性口号。",
+      "score": 319
+    },
+    {
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "source": "HN",
+      "summary": "作者从个人经历讨论 Anthropic 等强模型可能改变软件开发者的机会与行业格局，表达对“运气”不再的担忧。文章适合开发者思考 AI 编码工具普及后技能价值、职业路径和开源生态的变化。",
+      "score": 746
+    },
+    {
+      "title": "openclaw/openclaw -- The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
-      "summary": "openclaw 自称“真正会做事的 AI”，支持任意操作系统与平台，星标近 40 万。它将 Agent 能力落到本机执行，适合自动化运维、桌面任务与跨平台工作流。值得关注其权限模型与扩展方式，评估安全性后试用。",
-      "score": 396189
+      "summary": "openclaw 是强调“真正执行任务”的跨平台开源 AI Agent，可在不同操作系统与平台运行。它适合探索桌面自动化、系统操作和智能体工作流；开发者需重点关注权限隔离、安全审计与可控性。",
+      "score": 396568
     },
     {
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "source": "HN",
-      "summary": "GPT-6.3 Astra 在视频生成与 3D 建模上表现突出。生成式模型正从文本图像扩展到视频与三维资产，对内容工具和游戏开发管线影响直接。建议关注其质量、成本与 API 可用性，评估能否替代现有方案。",
-      "score": 382
-    },
-    {
-      "title": "obra/superpowers",
+      "title": "obra/superpowers -- An agentic skills framework & software development methodology that works.",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
-      "summary": "superpowers 是面向 Agent 的技能框架与软件开发方法论，星标超 33 万。它试图把提示、技能与流程规范化，提升编码代理的可控性与复用性。对使用 Claude Code 等工具的团队，可作为组织 AI 工作流的参考。",
-      "score": 337975
+      "summary": "obra/superpowers 提供面向 AI 编程代理的技能框架与开发方法论，强调可复用技能和工程化流程。它可帮助团队把 Claude Code、Codex 等工具纳入可控开发实践，提升 Agent 协作效率与可维护性。",
+      "score": 341739
     },
     {
-      "title": "affaan-m/ECC",
+      "title": "affaan-m/ECC -- The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "url": "https://github.com/affaan-m/ECC",
       "source": "GitHub",
-      "summary": "ECC 是 Agent harness 性能优化系统，覆盖技能、记忆、安全与 Claude Code、Codex、Cursor 等工具，星标超 32 万。它回应了代理上下文管理与能力沉淀的痛点，值得研究其架构以优化自家 Agent 工作流。",
-      "score": 323016
-    },
-    {
-      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-      "source": "HN",
-      "summary": "调查报道称美国网络安全公司 Kryptos Logic 向 Predator 间谍软件提供代码。安全厂商与被滥用的监控工具产生关联，凸显供应链与伦理审查的重要性。开发者应重新审视第三方安全组件的来源与合规风险。",
-      "score": 240
+      "summary": "affaan-m/ECC 是面向 Claude Code、Codex、Cursor 等代理工具的 harness 性能优化系统，整合技能、记忆、安全与研究流程。它反映 Agent 工程正从提示词技巧转向系统化可靠性与效率优化，适合构建生产级代理参考。",
+      "score": 326171
     }
   ]
 }
