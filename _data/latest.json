@@ -1,78 +1,78 @@
 {
-  "generated_at": "2026-12-21T18:20:35.540398Z",
-  "week": "2026 第 51 周",
+  "generated_at": "2026-12-28T19:33:23.066767Z",
+  "week": "2026 第 52 周",
   "year": 2026,
-  "week_number": 51,
+  "week_number": 52,
   "items": [
     {
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
       "source": "HN",
-      "summary": "安全研究披露 skills.sh 上约 4000 个恶意 Agent 技能可投递 Windows 信息窃取器，暴露 AI 技能供应链风险。开发者应审计第三方技能来源、权限与安装脚本，避免在本地或 CI 中盲目运行。",
-      "score": 134
+      "summary": "Ansible Galaxy 官方注册表遭重大入侵，可能波及大量依赖官方角色的自动化流水线。开发者应立即审计近期部署、核对角色校验和并轮换相关令牌，这是软件供应链信任的又一次警示。",
+      "score": 189
     },
     {
-      "title": "Working on Servo and improving the web platform for everyone",
-      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "title": "OpenSSH 10.7",
+      "url": "https://www.openssh.org/releasenotes.html",
       "source": "HN",
-      "summary": "本文介绍 Igalia 推进 Servo 浏览器引擎及 Web 平台兼容性的工作，涉及渲染、标准实现与社区协作。Servo 的进展为 Rust 生态和多样化浏览器内核提供选项，值得关注其对 Web 标准与嵌入场景的影响。",
-      "score": 353
+      "summary": "OpenSSH 10.7 发布，带来安全与兼容性改进。作为互联网基础设施基石，公网暴露的 SSH 服务应尽快评估并升级；对运维与安全团队而言，这类更新应纳入常规补丁窗口。",
+      "score": 410
     },
     {
-      "title": "OpenAI Voyager",
-      "url": "https://openai.com/index/voyager/",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
       "source": "HN",
-      "summary": "OpenAI 发布 Voyager，展示面向复杂任务的 AI 智能体能力与工具调用路径。其价值在于推动 Agent 从演示走向可执行工作流；开发者可关注其对应用集成、自动化编排和平台生态的潜在影响。",
-      "score": 392
+      "summary": "Anthropic 工程师被指在 Claude Desktop 植入木马，引发对桌面 AI 客户端透明性与本地权限的担忧。开发者需重新审视 AI 工具对凭证、源码与文件系统的访问边界，建立最小权限与审计机制。",
+      "score": 2453
     },
     {
-      "title": "Meta Spies on Muse Conversations",
-      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
       "source": "HN",
-      "summary": "报道称 Meta 会分析 Muse 对话内容，引发 AI 聊天隐私与数据使用边界争议。对开发者而言，这再次提示在集成大模型与社交平台时需明确用户授权、数据留存和合规策略，避免敏感信息外泄。",
-      "score": 338
+      "summary": "有研究者称 Anthropic 使用其成果并封禁账号，引发数据使用政策与研究伦理争议。对依赖闭源 API 的开发者，这是关于数据主权和平台风险的提醒，应关注条款变化并准备可替代方案。",
+      "score": 1328
     },
     {
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics/",
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
       "source": "HN",
-      "summary": "OpenAI 介绍 GPT-Ada 帮助物理学家推进数十年难题，体现 AI 在科研推理、假设生成与计算辅助上的潜力。开发者可关注科学智能体与领域工具链机会，但仍需重视结果验证和可复现性。",
-      "score": 240
+      "summary": "FastAPI 通过 FastMCP 原生支持 MCP，官方教程演示如何把后端能力暴露为智能体可调用工具。这标志 MCP 协议进入主流 Web 框架，开发者可用更少胶水代码将现有 API 接入 AI 工作流。",
+      "score": 139
     },
     {
-      "title": "Formal Methods Theater",
-      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
       "source": "HN",
-      "summary": "Hillel Wayne 批评形式化方法流于“剧场式”展示，指出验证工具与实际工程流程脱节。文章提醒开发者在安全关键系统中关注可落地验证、成本与团队协作，而非把形式化当作装饰性口号。",
-      "score": 319
+      "summary": "Mistral AI 披露安全泄露，要求 vibe sandbox 用户轮换凭证。事件提示快速迭代的 AI 平台在安全卫生上仍需补课；团队应立即更换 API key、检查访问日志，并建立密钥轮换与泄露响应流程。",
+      "score": 50
     },
     {
-      "title": "I hope Anthropic don’t bring an end to our luck",
-      "url": "https://simmsreeve.com/blog/lucky/",
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
       "source": "HN",
-      "summary": "作者从个人经历讨论 Anthropic 等强模型可能改变软件开发者的机会与行业格局，表达对“运气”不再的担忧。文章适合开发者思考 AI 编码工具普及后技能价值、职业路径和开源生态的变化。",
-      "score": 746
+      "summary": "CCC 演讲披露对 Starlink 用户终端的逆向与破解过程，展示消费级卫星设备的攻击面。对嵌入式与硬件安全研究者有参考价值，也提醒设备厂商加强固件加固与负责任的漏洞披露机制。",
+      "score": 210
     },
     {
-      "title": "openclaw/openclaw -- The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "title": "Geoffrey Hinton wants open weights banned",
+      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+      "source": "HN",
+      "summary": "Geoffrey Hinton 以 AI 切尔诺贝利为类比，主张禁止开放权重模型。该立场与开源模型生态直接冲突，若影响政策将改变本地推理与开源发布的空间；开发者应密切关注监管讨论与合规走向。",
+      "score": 120
+    },
+    {
+      "title": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "source": "GitHub",
-      "summary": "openclaw 是强调“真正执行任务”的跨平台开源 AI Agent，可在不同操作系统与平台运行。它适合探索桌面自动化、系统操作和智能体工作流；开发者需重点关注权限隔离、安全审计与可控性。",
-      "score": 396568
+      "summary": "openclaw 是主打真正执行任务的跨平台开源 AI agent，可运行于任意操作系统。超高星标反映 agent 执行框架的热度；开发者可用于评估自托管 agent 的可行性，但需先了解其权限与安全模型。",
+      "score": 396984
     },
     {
-      "title": "obra/superpowers -- An agentic skills framework & software development methodology that works.",
+      "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub",
-      "summary": "obra/superpowers 提供面向 AI 编程代理的技能框架与开发方法论，强调可复用技能和工程化流程。它可帮助团队把 Claude Code、Codex 等工具纳入可控开发实践，提升 Agent 协作效率与可维护性。",
-      "score": 341739
-    },
-    {
-      "title": "affaan-m/ECC -- The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "url": "https://github.com/affaan-m/ECC",
-      "source": "GitHub",
-      "summary": "affaan-m/ECC 是面向 Claude Code、Codex、Cursor 等代理工具的 harness 性能优化系统，整合技能、记忆、安全与研究流程。它反映 Agent 工程正从提示词技巧转向系统化可靠性与效率优化，适合构建生产级代理参考。",
-      "score": 326171
+      "summary": "obra/superpowers 提供面向 Claude Code、Codex 等编码智能体的技能框架与开发方法论，试图将提示与工作流标准化。对正在落地 AI 编码的团队，它提供了可复用的组织范式，值得作为参考实现研究。",
+      "score": 344973
     }
   ]
 }
